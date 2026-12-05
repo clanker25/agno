@@ -1,0 +1,5 @@
+[
+  {"id": "small", "subtotal": 40},
+  {"id": "boundary", "subtotal": 200},
+  {"id": "large", "subtotal": 126}
+]
